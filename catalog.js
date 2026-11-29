@@ -1410,7 +1410,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
     "adnUrl": null,
-    "episodesTotal": 179,
+    "episodesTotal": 180,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -1457,7 +1457,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Saison 2",
-        "episodesCount": 8
+        "episodesCount": 9
       }
     ],
     "openingUrl": "https://v.animethemes.moe/BlackClover-OP1-NCBD1080.webm",
@@ -21161,7 +21161,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/5bc04caee584d3f44263b57d7af8d356.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/G4PH0WX5J/aoashi",
     "adnUrl": null,
-    "episodesTotal": 32,
+    "episodesTotal": 33,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -21188,7 +21188,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Saison 2",
-        "episodesCount": 8
+        "episodesCount": 9
       }
     ],
     "openingUrl": "https://v.animethemes.moe/AoAshi-OP1.webm"
@@ -27482,7 +27482,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/63f5ccb3d772d7bc4f84f72f2e0476de.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00383998/dreamland",
     "adnUrl": null,
-    "episodesTotal": 12,
+    "episodesTotal": 14,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27505,11 +27505,11 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Dreamland (Version Française)",
-        "episodesCount": 6
+        "episodesCount": 7
       },
       {
         "name": "Dreamland (Version Japonaise)",
-        "episodesCount": 6
+        "episodesCount": 7
       }
     ]
   },
