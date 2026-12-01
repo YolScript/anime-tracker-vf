@@ -8887,7 +8887,8 @@ const DEFAULT_ANIME_DATA = [
         "episodesCount": 1
       }
     ],
-    "netflixUrl": "https://www.netflix.com/title/81696498"
+    "netflixUrl": "https://www.netflix.com/title/81696498",
+    "disneyUrl": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506"
   },
   {
     "id": "franchise-20631",
@@ -12673,7 +12674,7 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringAt": null,
     "seasons": [],
     "openingUrl": "https://v.animethemes.moe/Berserk-OP1.webm",
-    "netflixUrl": "https://www.netflix.com/title/80243876",
+    "netflixUrl": null,
     "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1a64d1d8-3d04-44d7-822d-95b5aa75b220"
   },
   {
@@ -14098,7 +14099,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0aba1551-7c33-a97a-e9db-2de790e07776"
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0aba1551-7c33-a97a-e9db-2de790e07776",
+    "disneyUrl": "https://www.disneyplus.com/browse/entity-5916118e-f665-4f6d-a60a-4b97a32e664d"
   },
   {
     "id": "adn-376",
@@ -27954,5 +27956,35 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringAt": null,
     "seasons": [],
     "netflixUrl": "https://www.netflix.com/title/81991076"
+  },
+  {
+    "id": "franchise-216895",
+    "titleFr": "Welsh & Shedar",
+    "titleOrig": "Aoki Denshou: Welsh & Shedar",
+    "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg",
+    "crunchyrollUrl": null,
+    "adnUrl": null,
+    "episodesTotal": 12,
+    "episodesWatched": 0,
+    "status": "plan-to-watch",
+    "rating": 0,
+    "siteRating": "3.0",
+    "trailerId": "4QafpDIgjS4",
+    "genres": "Adventure, Fantasy",
+    "synopsis": "The story of Aoki Denshou Welsh & Shedar follows Welsh, a teenage boy from the country who loves to cook, and Shedar, a young prince who is destined to become king one day. When the two young men with very different lives are thrown together by a chance encounter, the wheels of fate begin to turn, and soon they must work together to bring about a peaceful future by stopping a cruel despot from conquering the world.\n(Source: Crunchyroll)",
+    "cast": "",
+    "airingStatus": "RELEASING",
+    "releaseDate": "02/10/2026",
+    "lastEpisodeDate": null,
+    "rawStartDate": {
+      "year": 2026,
+      "month": 10,
+      "day": 2
+    },
+    "rawEndDate": null,
+    "nextAiringEpisode": null,
+    "nextAiringAt": null,
+    "seasons": [],
+    "netflixUrl": "https://www.netflix.com/title/83200896"
   }
 ];
