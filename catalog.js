@@ -1397,7 +1397,7 @@ const DEFAULT_ANIME_DATA = [
         "episodesCount": 5
       },
       {
-        "name": "Haikyu!! The Dumpster Battle",
+        "name": "HAIKYU!! The Dumpster Battle",
         "episodesCount": 1
       }
     ],
@@ -4974,7 +4974,7 @@ const DEFAULT_ANIME_DATA = [
         "episodesCount": 5
       },
       {
-        "name": "Haikyu!! The Dumpster Battle",
+        "name": "HAIKYU!! The Dumpster Battle",
         "episodesCount": 1
       }
     ],
@@ -24763,7 +24763,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/2aa639bbbb7600222f764a8a11dfc174.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/G24H1N334/the-detective-is-already-dead",
     "adnUrl": null,
-    "episodesTotal": 20,
+    "episodesTotal": 21,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -24794,7 +24794,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Saison 2",
-        "episodesCount": 8
+        "episodesCount": 9
       }
     ]
   },
@@ -27624,7 +27624,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/68bbb0dc0edfe3e8b8fc61db10092b1b.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00383994/magic-knight-rayearth-2026",
     "adnUrl": null,
-    "episodesTotal": 8,
+    "episodesTotal": 9,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27647,7 +27647,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 8
+        "episodesCount": 9
       }
     ]
   },
