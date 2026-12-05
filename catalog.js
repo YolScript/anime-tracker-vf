@@ -4595,7 +4595,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx161645-QLbzHXiYRgV2.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
     "adnUrl": null,
-    "episodesTotal": 57,
+    "episodesTotal": 58,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -4630,7 +4630,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Les Carnets de l'apothicaire Saison 3",
-        "episodesCount": 9
+        "episodesCount": 10
       }
     ],
     "openingUrl": "https://v.animethemes.moe/KusuriyaNoHitorigoto-OP1-NCBD1080.webm",
@@ -5133,7 +5133,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151801-XxVf22Le6C8o.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/GDKHZEP8W/mashle-magic-and-muscles",
     "adnUrl": null,
-    "episodesTotal": 25,
+    "episodesTotal": 26,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -5165,6 +5165,10 @@ const DEFAULT_ANIME_DATA = [
       {
         "name": "MASHLE: MAGIC AND MUSCLES The Divine Visionary Candidate Exam Arc",
         "episodesCount": 12
+      },
+      {
+        "name": "Trailer",
+        "episodesCount": 1
       }
     ],
     "openingUrl": "https://v.animethemes.moe/Mashle-OP1.webm"
@@ -8686,7 +8690,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx129898-FRUzDtPhRigt.jpg",
     "crunchyrollUrl": "https://crunchyroll.com/series/GMEHME55K",
     "adnUrl": null,
-    "episodesTotal": 12,
+    "episodesTotal": 13,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -8714,6 +8718,10 @@ const DEFAULT_ANIME_DATA = [
       {
         "name": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
         "episodesCount": 12
+      },
+      {
+        "name": "Trailer",
+        "episodesCount": 1
       }
     ],
     "openingUrl": "https://v.animethemes.moe/AnsatsuKizoku-OP1-NCBD1080.webm"
@@ -10110,7 +10118,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151970-xtIx3VqEk02X.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/G79H23Z8P/shangri-la-frontier",
     "adnUrl": null,
-    "episodesTotal": 51,
+    "episodesTotal": 52,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -10142,6 +10150,10 @@ const DEFAULT_ANIME_DATA = [
       {
         "name": "Saison 2",
         "episodesCount": 25
+      },
+      {
+        "name": "Trailer",
+        "episodesCount": 1
       }
     ],
     "openingUrl": "https://v.animethemes.moe/ShangrilaFrontier-OP1.webm",
@@ -16066,7 +16078,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177474-oHil1yLWldfl.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GP5HJ84D2/tougen-anki",
     "adnUrl": null,
-    "episodesTotal": 33,
+    "episodesTotal": 34,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -16097,7 +16109,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Arc des chutes de Kegon à Nikkô",
-        "episodesCount": 9
+        "episodesCount": 10
       }
     ],
     "netflixUrl": "https://www.netflix.com/title/81969861",
@@ -27590,7 +27602,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/48db2568a6d8fa91c95cb4dfd582157e.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00383999/firefly-wedding",
     "adnUrl": null,
-    "episodesTotal": 8,
+    "episodesTotal": 9,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27613,7 +27625,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 8
+        "episodesCount": 9
       }
     ]
   },
@@ -27760,7 +27772,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/39a7856c1737fecc47552dba64b4c8e2.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00384015/the-vermilion-mask",
     "adnUrl": null,
-    "episodesTotal": 8,
+    "episodesTotal": 9,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27783,7 +27795,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 8
+        "episodesCount": 9
       }
     ]
   },
