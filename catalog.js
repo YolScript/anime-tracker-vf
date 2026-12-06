@@ -1410,7 +1410,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
     "adnUrl": null,
-    "episodesTotal": 180,
+    "episodesTotal": 181,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -1457,7 +1457,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Saison 2",
-        "episodesCount": 9
+        "episodesCount": 10
       }
     ],
     "openingUrl": "https://v.animethemes.moe/BlackClover-OP1-NCBD1080.webm",
@@ -3632,7 +3632,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171018-60q1B6GK2Ghb.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/GG5H5XQ0D/dan-da-dan",
     "adnUrl": "https://animationdigitalnetwork.fr/video/1160-dan-da-dan",
-    "episodesTotal": 26,
+    "episodesTotal": 24,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -21175,7 +21175,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/5bc04caee584d3f44263b57d7af8d356.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/G4PH0WX5J/aoashi",
     "adnUrl": null,
-    "episodesTotal": 33,
+    "episodesTotal": 34,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -21202,7 +21202,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Saison 2",
-        "episodesCount": 9
+        "episodesCount": 10
       }
     ],
     "openingUrl": "https://v.animethemes.moe/AoAshi-OP1.webm"
@@ -27496,7 +27496,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/63f5ccb3d772d7bc4f84f72f2e0476de.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00383998/dreamland",
     "adnUrl": null,
-    "episodesTotal": 14,
+    "episodesTotal": 16,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27519,11 +27519,11 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Dreamland (Version Française)",
-        "episodesCount": 7
+        "episodesCount": 8
       },
       {
         "name": "Dreamland (Version Japonaise)",
-        "episodesCount": 7
+        "episodesCount": 8
       }
     ]
   },
