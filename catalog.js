@@ -3632,7 +3632,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171018-60q1B6GK2Ghb.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/GG5H5XQ0D/dan-da-dan",
     "adnUrl": "https://animationdigitalnetwork.fr/video/1160-dan-da-dan",
-    "episodesTotal": 24,
+    "episodesTotal": 26,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27534,7 +27534,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/0a8942e9c744767f087361f4a254b930.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers",
     "adnUrl": null,
-    "episodesTotal": 8,
+    "episodesTotal": 9,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27557,7 +27557,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 8
+        "episodesCount": 9
       }
     ]
   },
@@ -27704,7 +27704,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00384004/overgeared",
     "adnUrl": null,
-    "episodesTotal": 10,
+    "episodesTotal": 11,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27727,7 +27727,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ]
   },
@@ -27738,7 +27738,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/6797ecdfc96f0a83c8d4983a0dae5c82.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
     "adnUrl": null,
-    "episodesTotal": 9,
+    "episodesTotal": 10,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27761,7 +27761,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 9
+        "episodesCount": 10
       }
     ]
   },
