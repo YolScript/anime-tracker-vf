@@ -3632,7 +3632,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171018-60q1B6GK2Ghb.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/GG5H5XQ0D/dan-da-dan",
     "adnUrl": "https://animationdigitalnetwork.fr/video/1160-dan-da-dan",
-    "episodesTotal": 26,
+    "episodesTotal": 24,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -11978,7 +11978,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringAt": null,
     "seasons": [],
     "openingUrl": "https://v.animethemes.moe/Bokuyaba-OP1-NCBD1080.webm",
-    "netflixUrl": "https://www.netflix.com/title/81788312"
+    "netflixUrl": "https://www.netflix.com/title/81788312",
+    "disneyUrl": "https://www.disneyplus.com/browse/entity-71fb8e68-489c-4a24-8e10-9cb34ad58acd"
   },
   {
     "id": "adn-1122",
