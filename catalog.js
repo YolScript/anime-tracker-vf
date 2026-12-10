@@ -753,7 +753,7 @@ const DEFAULT_ANIME_DATA = [
     ],
     "openingUrl": "https://v.animethemes.moe/Naruto-OP1.webm",
     "netflixUrl": "https://www.netflix.com/title/70205012",
-    "primeUrl": null,
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5eb6f772-ac40-3165-11cf-4eaaa6925a0d",
     "disneyUrl": "https://www.disneyplus.com/browse/entity-bc2dae95-23e6-45dc-8177-066425b10fa0"
   },
   {
@@ -1228,7 +1228,7 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringAt": null,
     "seasons": [
       {
-        "name": "Your Lie in April",
+        "name": "Season 1",
         "episodesCount": 22
       }
     ],
@@ -1866,7 +1866,7 @@ const DEFAULT_ANIME_DATA = [
       }
     ],
     "openingUrl": "https://v.animethemes.moe/Horimiya-OP1-BD1080.webm",
-    "netflixUrl": null
+    "netflixUrl": "https://www.netflix.com/title/81020819"
   },
   {
     "id": "franchise-21202",
@@ -2569,7 +2569,7 @@ const DEFAULT_ANIME_DATA = [
         }
       }
     ],
-    "netflixUrl": null
+    "netflixUrl": "https://www.netflix.com/title/80987039"
   },
   {
     "id": "franchise-120120",
@@ -3516,7 +3516,7 @@ const DEFAULT_ANIME_DATA = [
       }
     ],
     "openingUrl": "https://v.animethemes.moe/FairyTail-OP1.webm",
-    "primeUrl": null,
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.feb85fea-a45d-f8af-423a-9d7843d1cbe1",
     "netflixUrl": "https://www.netflix.com/title/70266998"
   },
   {
@@ -7616,7 +7616,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97938-BnF6M5yTaNB1.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GR75Q020Y/boruto-naruto-next-generations",
     "adnUrl": null,
-    "episodesTotal": 282,
+    "episodesTotal": 283,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -7667,7 +7667,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Season 7",
-        "episodesCount": 29
+        "episodesCount": 30
       },
       {
         "name": "Season 8",
@@ -7691,8 +7691,8 @@ const DEFAULT_ANIME_DATA = [
       }
     ],
     "openingUrl": "https://v.animethemes.moe/Boruto-OP1-BD1080.webm",
-    "primeUrl": null,
-    "netflixUrl": null
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58b69cc5-3950-9951-0002-325a5d14e6dc",
+    "netflixUrl": "https://www.netflix.com/title/81080523"
   },
   {
     "id": "franchise-108489",
@@ -10841,7 +10841,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [],
     "openingUrl": "https://v.animethemes.moe/YofukashiNoUta-OP1-BD1080.webm",
     "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e501fdee-d5ef-4dfe-8ead-aea95e0cdbd3",
-    "netflixUrl": null
+    "netflixUrl": "https://www.netflix.com/title/81621036"
   },
   {
     "id": "adn-444",
@@ -11289,9 +11289,7 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringAt": null,
     "seasons": [],
     "openingUrl": "https://v.animethemes.moe/X-OP1.webm",
-    "primeUrl": null,
-    "noVf": true,
-    "unavailable": true
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dd767ebc-2050-41ab-9289-eb38f11c7104"
   },
   {
     "id": "adn-1187",
@@ -11322,7 +11320,7 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringAt": null,
     "seasons": [],
     "openingUrl": "https://v.animethemes.moe/FairyTail100NenQuest-OP1.webm",
-    "netflixUrl": null,
+    "netflixUrl": "https://www.netflix.com/title/81910168",
     "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f0264417-5fbc-429e-a7f3-3152c9cfb882"
   },
   {
@@ -11484,7 +11482,7 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "netflixUrl": null,
+    "netflixUrl": "https://www.netflix.com/title/81910115",
     "disneyUrl": "https://www.disneyplus.com/browse/entity-9e0f146c-5c4b-447b-8265-6f99f5bc0d61"
   },
   {
@@ -11980,7 +11978,7 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringAt": null,
     "seasons": [],
     "openingUrl": "https://v.animethemes.moe/Bokuyaba-OP1-NCBD1080.webm",
-    "netflixUrl": null,
+    "netflixUrl": "https://www.netflix.com/title/81788312",
     "disneyUrl": "https://www.disneyplus.com/browse/entity-71fb8e68-489c-4a24-8e10-9cb34ad58acd"
   },
   {
@@ -12137,7 +12135,7 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringAt": null,
     "seasons": [],
     "openingUrl": "https://v.animethemes.moe/ShadowGarden-OP1-NCBD1080.webm",
-    "netflixUrl": null,
+    "netflixUrl": "https://www.netflix.com/title/81642096",
     "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ff3d02a7-4f3f-4eb6-84dc-63eb0d2e7466",
     "disneyUrl": "https://www.disneyplus.com/browse/entity-c0ed3ad5-47e8-42f1-b54e-e22f5a7d98e9"
   },
@@ -13511,9 +13509,7 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "primeUrl": null,
-    "noVf": true,
-    "unavailable": true
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dc30a333-0aa6-4196-a55d-665b93dba8f9"
   },
   {
     "id": "adn-704",
@@ -15379,10 +15375,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "netflixUrl": null,
-    "openingUrl": "https://v.animethemes.moe/Kingdom-OP1.webm",
-    "noVf": true,
-    "unavailable": true
+    "netflixUrl": "https://www.netflix.com/title/80172949",
+    "openingUrl": "https://v.animethemes.moe/Kingdom-OP1.webm"
   },
   {
     "id": "franchise-170083",
@@ -16787,10 +16781,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "primeUrl": null,
-    "openingUrl": "https://v.animethemes.moe/SakamichiNoApollon-OP1.webm",
-    "noVf": true,
-    "unavailable": true
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8335a45b-61e6-4a8c-9c17-81ffbaf74b9b",
+    "openingUrl": "https://v.animethemes.moe/SakamichiNoApollon-OP1.webm"
   },
   {
     "id": "franchise-20946",
@@ -16824,10 +16816,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "netflixUrl": null,
-    "openingUrl": "https://v.animethemes.moe/OreMonogatari-OP1.webm",
-    "noVf": true,
-    "unavailable": true
+    "netflixUrl": "https://www.netflix.com/title/81409988",
+    "openingUrl": "https://v.animethemes.moe/OreMonogatari-OP1.webm"
   },
   {
     "id": "franchise-151799",
@@ -17597,10 +17587,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "primeUrl": null,
-    "openingUrl": "https://v.animethemes.moe/BloodLad-OP1.webm",
-    "noVf": true,
-    "unavailable": true
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.83b7632a-4038-43ab-9404-41cb6d42612b",
+    "openingUrl": "https://v.animethemes.moe/BloodLad-OP1.webm"
   },
   {
     "id": "franchise-181841",
@@ -18017,10 +18005,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "netflixUrl": null,
-    "openingUrl": "https://v.animethemes.moe/AhiruNoSora-OP1.webm",
-    "noVf": true,
-    "unavailable": true
+    "netflixUrl": "https://www.netflix.com/title/80245713",
+    "openingUrl": "https://v.animethemes.moe/AhiruNoSora-OP1.webm"
   },
   {
     "id": "franchise-109946",
@@ -18571,10 +18557,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "primeUrl": null,
-    "openingUrl": "https://v.animethemes.moe/RahXephon-OP1.webm",
-    "noVf": true,
-    "unavailable": true
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5c1aa57c-6194-4419-a7cd-1a47f3d290c5",
+    "openingUrl": "https://v.animethemes.moe/RahXephon-OP1.webm"
   },
   {
     "id": "franchise-154643",
@@ -24712,7 +24696,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/a0c91a42fd3804b47947c35928d13cb3.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/G24H1NWKE/the-beginning-after-the-end",
     "adnUrl": null,
-    "episodesTotal": 24,
+    "episodesTotal": 25,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -24744,6 +24728,10 @@ const DEFAULT_ANIME_DATA = [
       {
         "name": "Saison 2",
         "episodesCount": 12
+      },
+      {
+        "name": "The Beginning After the End Season 2",
+        "episodesCount": 1
       }
     ]
   },
@@ -26228,10 +26216,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "netflixUrl": null,
-    "primeUrl": null,
-    "noVf": true,
-    "unavailable": true
+    "netflixUrl": "https://www.netflix.com/title/80000603",
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8ab85087-71a9-836e-90c9-e08ac5eb0f0a"
   },
   {
     "id": "franchise-153518",
@@ -27859,7 +27845,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/c88d7ed27873ff262e1f2808e02f1b99.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system",
     "adnUrl": null,
-    "episodesTotal": 23,
+    "episodesTotal": 24,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27882,7 +27868,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 23
+        "episodesCount": 24
       }
     ]
   },
@@ -28016,8 +28002,6 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "netflixUrl": null,
-    "noVf": true,
-    "unavailable": true
+    "netflixUrl": "https://www.netflix.com/title/83200896"
   }
 ];
