@@ -404,7 +404,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GRMG8ZQZR/one-piece",
     "adnUrl": "https://animationdigitalnetwork.fr/video/561-one-piece",
-    "episodesTotal": 1291,
+    "episodesTotal": 1278,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -511,7 +511,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Dressrosa",
-        "episodesCount": 122
+        "episodesCount": 115
       },
       {
         "name": "One Piece: Episode of Sabo",
@@ -527,7 +527,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Île Whole Cake",
-        "episodesCount": 109
+        "episodesCount": 103
       },
       {
         "name": "Pays de Wano",
@@ -4595,7 +4595,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx161645-QLbzHXiYRgV2.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
     "adnUrl": null,
-    "episodesTotal": 58,
+    "episodesTotal": 59,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -4630,7 +4630,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Les Carnets de l'apothicaire Saison 3",
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ],
     "openingUrl": "https://v.animethemes.moe/KusuriyaNoHitorigoto-OP1-NCBD1080.webm",
@@ -14718,7 +14718,8 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [],
     "openingUrl": "https://v.animethemes.moe/Naruto-OP1.webm",
     "netflixUrl": "https://www.netflix.com/title/70074559",
-    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d0b6a7ab-204d-6fff-7737-584d42e18d1f"
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d0b6a7ab-204d-6fff-7737-584d42e18d1f",
+    "disneyUrl": "https://www.disneyplus.com/browse/entity-ec26d059-894f-44e7-80ac-e7e20aaed081"
   },
   {
     "id": "franchise-99088",
@@ -16079,7 +16080,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177474-oHil1yLWldfl.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GP5HJ84D2/tougen-anki",
     "adnUrl": null,
-    "episodesTotal": 34,
+    "episodesTotal": 35,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -16110,7 +16111,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Arc des chutes de Kegon à Nikkô",
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ],
     "netflixUrl": "https://www.netflix.com/title/81969861",
@@ -21595,7 +21596,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/41c3cd1d910578720cdaa307c9e06061.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GZJH3D7G9/captain-tsubasa",
     "adnUrl": null,
-    "episodesTotal": 52,
+    "episodesTotal": 91,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -21621,8 +21622,12 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringAt": null,
     "seasons": [
       {
-        "name": "Captain Tsubasa 2018",
+        "name": "Captain Tsubasa",
         "episodesCount": 52
+      },
+      {
+        "name": "Captain Tsubasa Saison 2, Junior Youth Arc",
+        "episodesCount": 39
       }
     ],
     "openingUrl": "https://v.animethemes.moe/CaptainTsubasa2018-OP1.webm",
@@ -27607,7 +27612,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/48db2568a6d8fa91c95cb4dfd582157e.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00383999/firefly-wedding",
     "adnUrl": null,
-    "episodesTotal": 9,
+    "episodesTotal": 10,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27630,7 +27635,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 9
+        "episodesCount": 10
       }
     ]
   },
