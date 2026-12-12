@@ -404,7 +404,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GRMG8ZQZR/one-piece",
     "adnUrl": "https://animationdigitalnetwork.fr/video/561-one-piece",
-    "episodesTotal": 1278,
+    "episodesTotal": 1267,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -511,7 +511,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Dressrosa",
-        "episodesCount": 115
+        "episodesCount": 107
       },
       {
         "name": "One Piece: Episode of Sabo",
@@ -527,7 +527,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Île Whole Cake",
-        "episodesCount": 103
+        "episodesCount": 100
       },
       {
         "name": "Pays de Wano",
@@ -1410,7 +1410,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
     "adnUrl": null,
-    "episodesTotal": 181,
+    "episodesTotal": 182,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -1457,7 +1457,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Saison 2",
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ],
     "openingUrl": "https://v.animethemes.moe/BlackClover-OP1-NCBD1080.webm",
@@ -27506,7 +27506,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/63f5ccb3d772d7bc4f84f72f2e0476de.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00383998/dreamland",
     "adnUrl": null,
-    "episodesTotal": 16,
+    "episodesTotal": 18,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27529,11 +27529,11 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Dreamland (Version Française)",
-        "episodesCount": 8
+        "episodesCount": 9
       },
       {
         "name": "Dreamland (Version Japonaise)",
-        "episodesCount": 8
+        "episodesCount": 9
       }
     ]
   },
@@ -27782,7 +27782,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/39a7856c1737fecc47552dba64b4c8e2.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00384015/the-vermilion-mask",
     "adnUrl": null,
-    "episodesTotal": 9,
+    "episodesTotal": 10,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27805,7 +27805,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 9
+        "episodesCount": 10
       }
     ]
   },
