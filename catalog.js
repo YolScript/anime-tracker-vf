@@ -404,7 +404,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GRMG8ZQZR/one-piece",
     "adnUrl": "https://animationdigitalnetwork.fr/video/561-one-piece",
-    "episodesTotal": 1267,
+    "episodesTotal": 1257,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -511,7 +511,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Dressrosa",
-        "episodesCount": 107
+        "episodesCount": 104
       },
       {
         "name": "One Piece: Episode of Sabo",
@@ -527,7 +527,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Île Whole Cake",
-        "episodesCount": 100
+        "episodesCount": 95
       },
       {
         "name": "Pays de Wano",
@@ -535,7 +535,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Egghead",
-        "episodesCount": 78
+        "episodesCount": 76
       },
       {
         "name": "One Piece HEROINES Special",
@@ -21177,7 +21177,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/5bc04caee584d3f44263b57d7af8d356.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/G4PH0WX5J/aoashi",
     "adnUrl": null,
-    "episodesTotal": 34,
+    "episodesTotal": 35,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -21204,7 +21204,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Saison 2",
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ],
     "openingUrl": "https://v.animethemes.moe/AoAshi-OP1.webm"
@@ -27544,7 +27544,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/0a8942e9c744767f087361f4a254b930.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers",
     "adnUrl": null,
-    "episodesTotal": 9,
+    "episodesTotal": 10,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27567,7 +27567,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 9
+        "episodesCount": 10
       }
     ]
   },
@@ -27714,7 +27714,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00384004/overgeared",
     "adnUrl": null,
-    "episodesTotal": 11,
+    "episodesTotal": 12,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27737,7 +27737,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 11
+        "episodesCount": 12
       }
     ]
   },
@@ -27748,7 +27748,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/6797ecdfc96f0a83c8d4983a0dae5c82.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
     "adnUrl": null,
-    "episodesTotal": 10,
+    "episodesTotal": 11,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27771,7 +27771,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ]
   },
