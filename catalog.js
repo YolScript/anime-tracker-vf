@@ -404,7 +404,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GRMG8ZQZR/one-piece",
     "adnUrl": "https://animationdigitalnetwork.fr/video/561-one-piece",
-    "episodesTotal": 1257,
+    "episodesTotal": 1253,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -511,7 +511,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Dressrosa",
-        "episodesCount": 104
+        "episodesCount": 101
       },
       {
         "name": "One Piece: Episode of Sabo",
@@ -527,7 +527,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Île Whole Cake",
-        "episodesCount": 95
+        "episodesCount": 92
       },
       {
         "name": "Pays de Wano",
@@ -535,7 +535,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Egghead",
-        "episodesCount": 76
+        "episodesCount": 78
       },
       {
         "name": "One Piece HEROINES Special",
