@@ -404,7 +404,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GRMG8ZQZR/one-piece",
     "adnUrl": "https://animationdigitalnetwork.fr/video/561-one-piece",
-    "episodesTotal": 1253,
+    "episodesTotal": 1291,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -511,7 +511,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Dressrosa",
-        "episodesCount": 101
+        "episodesCount": 122
       },
       {
         "name": "One Piece: Episode of Sabo",
@@ -527,7 +527,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Île Whole Cake",
-        "episodesCount": 92
+        "episodesCount": 109
       },
       {
         "name": "Pays de Wano",
@@ -5133,7 +5133,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151801-XxVf22Le6C8o.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/GDKHZEP8W/mashle-magic-and-muscles",
     "adnUrl": null,
-    "episodesTotal": 26,
+    "episodesTotal": 25,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -5223,8 +5223,7 @@ const DEFAULT_ANIME_DATA = [
       }
     ],
     "openingUrl": "https://v.animethemes.moe/SamuraiChamploo-OP1-NCBD1080.webm",
-    "noVf": true,
-    "unavailable": true
+    "netflixUrl": "https://www.netflix.com/title/70213065"
   },
   {
     "id": "franchise-5680",
@@ -8690,7 +8689,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx129898-FRUzDtPhRigt.jpg",
     "crunchyrollUrl": "https://crunchyroll.com/series/GMEHME55K",
     "adnUrl": null,
-    "episodesTotal": 13,
+    "episodesTotal": 12,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -10118,7 +10117,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151970-xtIx3VqEk02X.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/G79H23Z8P/shangri-la-frontier",
     "adnUrl": null,
-    "episodesTotal": 52,
+    "episodesTotal": 51,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -28007,6 +28006,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "netflixUrl": "https://www.netflix.com/title/83200896"
+    "netflixUrl": null,
+    "noVf": true,
+    "unavailable": true
   }
 ];
