@@ -24784,7 +24784,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/2aa639bbbb7600222f764a8a11dfc174.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/G24H1N334/the-detective-is-already-dead",
     "adnUrl": null,
-    "episodesTotal": 22,
+    "episodesTotal": 23,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -24815,7 +24815,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Saison 2",
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ]
   },
