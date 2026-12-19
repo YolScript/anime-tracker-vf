@@ -4595,7 +4595,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx161645-QLbzHXiYRgV2.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
     "adnUrl": null,
-    "episodesTotal": 59,
+    "episodesTotal": 60,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -4630,7 +4630,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Les Carnets de l'apothicaire Saison 3",
-        "episodesCount": 11
+        "episodesCount": 12
       }
     ],
     "openingUrl": "https://v.animethemes.moe/KusuriyaNoHitorigoto-OP1-NCBD1080.webm",
@@ -16079,7 +16079,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177474-oHil1yLWldfl.jpg",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GP5HJ84D2/tougen-anki",
     "adnUrl": null,
-    "episodesTotal": 35,
+    "episodesTotal": 36,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -16110,7 +16110,7 @@ const DEFAULT_ANIME_DATA = [
       },
       {
         "name": "Arc des chutes de Kegon à Nikkô",
-        "episodesCount": 11
+        "episodesCount": 12
       }
     ],
     "netflixUrl": "https://www.netflix.com/title/81969861",
@@ -19750,7 +19750,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5569cccd-66a9-4747-931a-56a5a8120488"
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5569cccd-66a9-4747-931a-56a5a8120488",
+    "netflixUrl": "https://www.netflix.com/title/70297628"
   },
   {
     "id": "franchise-3786",
@@ -19784,7 +19785,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa1d2b4d-e4ff-4867-ad95-7630633bad9d"
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa1d2b4d-e4ff-4867-ad95-7630633bad9d",
+    "netflixUrl": "https://www.netflix.com/title/83163001"
   },
   {
     "id": "franchise-32",
@@ -19886,7 +19888,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e5518578-d70e-44f1-aca2-1858375be1cc"
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e5518578-d70e-44f1-aca2-1858375be1cc",
+    "netflixUrl": "https://www.netflix.com/title/83162991"
   },
   {
     "id": "franchise-3784",
@@ -19920,7 +19923,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringEpisode": null,
     "nextAiringAt": null,
     "seasons": [],
-    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fdd997fe-4acd-4348-a926-a7cda983026d"
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fdd997fe-4acd-4348-a926-a7cda983026d",
+    "netflixUrl": "https://www.netflix.com/title/70129020"
   },
   {
     "id": "franchise-142494",
@@ -27611,7 +27615,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/48db2568a6d8fa91c95cb4dfd582157e.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00383999/firefly-wedding",
     "adnUrl": null,
-    "episodesTotal": 10,
+    "episodesTotal": 11,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27634,7 +27638,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ]
   },
@@ -27781,7 +27785,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/39a7856c1737fecc47552dba64b4c8e2.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00384015/the-vermilion-mask",
     "adnUrl": null,
-    "episodesTotal": 10,
+    "episodesTotal": 11,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27804,7 +27808,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ]
   },
