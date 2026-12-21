@@ -20789,7 +20789,8 @@ const DEFAULT_ANIME_DATA = [
     "nextAiringAt": null,
     "seasons": [],
     "disneyUrl": "https://www.disneyplus.com/browse/entity-d92a1129-a511-4f89-99a0-d7f8cb40caf7",
-    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.06b86c42-dfe4-eb9d-3f1f-46c909b16947"
+    "primeUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.06b86c42-dfe4-eb9d-3f1f-46c909b16947",
+    "netflixUrl": "https://www.netflix.com/title/83674719"
   },
   {
     "id": "franchise-128740",
@@ -27547,7 +27548,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/0a8942e9c744767f087361f4a254b930.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers",
     "adnUrl": null,
-    "episodesTotal": 10,
+    "episodesTotal": 11,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27570,7 +27571,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 10
+        "episodesCount": 11
       }
     ]
   },
@@ -27751,7 +27752,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/6797ecdfc96f0a83c8d4983a0dae5c82.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
     "adnUrl": null,
-    "episodesTotal": 11,
+    "episodesTotal": 12,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27774,7 +27775,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 11
+        "episodesCount": 12
       }
     ]
   },
