@@ -2090,6 +2090,10 @@ const DEFAULT_ANIME_DATA = [
         "episodesCount": 26
       },
       {
+        "name": "Season 1: JoJo's Bizarre Adventure Re-Edited",
+        "episodesCount": 3
+      },
+      {
         "name": "Season 2: Stardust Crusaders",
         "episodesCount": 48
       },
@@ -2100,10 +2104,6 @@ const DEFAULT_ANIME_DATA = [
       {
         "name": "Season 4: Golden Wind",
         "episodesCount": 40
-      },
-      {
-        "name": "Season 1: JoJo's Bizarre Adventure Re-Edited",
-        "episodesCount": 3
       }
     ],
     "openingUrl": "https://v.animethemes.moe/JojoNoKimyouNaBouken-OP1.webm"
@@ -4029,6 +4029,10 @@ const DEFAULT_ANIME_DATA = [
         "episodesCount": 26
       },
       {
+        "name": "Season 1: JoJo's Bizarre Adventure Re-Edited",
+        "episodesCount": 3
+      },
+      {
         "name": "Season 2: Stardust Crusaders",
         "episodesCount": 48
       },
@@ -4039,10 +4043,6 @@ const DEFAULT_ANIME_DATA = [
       {
         "name": "Season 4: Golden Wind",
         "episodesCount": 40
-      },
-      {
-        "name": "Season 1: JoJo's Bizarre Adventure Re-Edited",
-        "episodesCount": 3
       }
     ],
     "openingUrl": "https://v.animethemes.moe/JojoNoKimyouNaBoukenS2-OP1.webm"
@@ -4474,6 +4474,10 @@ const DEFAULT_ANIME_DATA = [
         "episodesCount": 26
       },
       {
+        "name": "Season 1: JoJo's Bizarre Adventure Re-Edited",
+        "episodesCount": 3
+      },
+      {
         "name": "Season 2: Stardust Crusaders",
         "episodesCount": 48
       },
@@ -4484,10 +4488,6 @@ const DEFAULT_ANIME_DATA = [
       {
         "name": "Season 4: Golden Wind",
         "episodesCount": 40
-      },
-      {
-        "name": "Season 1: JoJo's Bizarre Adventure Re-Edited",
-        "episodesCount": 3
       }
     ],
     "openingUrl": "https://v.animethemes.moe/JojoNoKimyouNaBoukenS4-OP1.webm"
@@ -27854,7 +27854,7 @@ const DEFAULT_ANIME_DATA = [
     "imageUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/c88d7ed27873ff262e1f2808e02f1b99.png",
     "crunchyrollUrl": "https://www.crunchyroll.com/fr/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system",
     "adnUrl": null,
-    "episodesTotal": 25,
+    "episodesTotal": 26,
     "episodesWatched": 0,
     "status": "plan-to-watch",
     "rating": 0,
@@ -27877,7 +27877,7 @@ const DEFAULT_ANIME_DATA = [
     "seasons": [
       {
         "name": "Saison 1",
-        "episodesCount": 25
+        "episodesCount": 26
       }
     ]
   },
